@@ -186,6 +186,17 @@
           "end": "\\}\\}",
           "patterns": [
             {
+              "match": "(?<=^|\\{\\{|,)\\s*([_$[:alpha:]][_$[:alnum:]]*)\\s*(:)",
+              "captures": {
+                "1": {
+                  "name": "meta.object-literal.key.js"
+                },
+                "2": {
+                  "name": "punctuation.separator.key-value.js"
+                }
+              }
+            },
+            {
               "include": "source.js#expression"
             }
           ],
