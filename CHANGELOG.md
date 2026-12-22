@@ -1,3 +1,7 @@
+未发布
+==================
+* 修复启用 Babel JavaScript 时，`template` 的多行 `data` 导致后续 WXML 标签和注释高亮异常的问题。
+
 2.4.14 / 2024-11-23
 ==================
 * fix: prettier.format异步接口兼容支持 [#185](https://github.com/wx-minapp/minapp-vscode/pull/185)

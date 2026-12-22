@@ -153,6 +153,15 @@ vue 中的 template 板支持两个属性：
 
 ### 模板文件中 js 变量高亮（纯 wxml 或 pug 文件才支持，vue 文件不支持）
 
+WXML 的 `template` 支持在 `data` 中分行传入多个字段，最后一个字段可以省略尾逗号。
+
+```xml
+<template is="card" data="{{
+  title: item.title,
+  active: false
+}}"></template>
+```
+
 - 默认关闭高亮，可以配置 `minapp-vscode.disableDecorate` 为 `true` 来开启高亮
 - 默认高亮颜色使用紫色，可以配置 `minapp-vscode.decorateType` 来使用你喜欢的颜色，如 `{"color": "red"}`
 - 默认会将 "{{" 与 "}}" 之间的所有字符都高亮，可以配置 `minapp-vscode.decorateComplexInterpolation` 为 `false`，这样只有变量（如：`foo`, `foo.prop`, `foo[1]`）会高亮，而表达式（如：`foo + bar`, `foo < 3`）不会高亮，而使用原本的颜色
